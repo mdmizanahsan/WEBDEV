@@ -22,3 +22,11 @@ img{
         box-shadow: 0px 6px 30px rgb(245, 1, 192);
 
 }
+
+.card1{
+    height: 300px;
+    width: 200px;
+    border-radius: 20px;
+    border: 2px solid black;
+    display: inline-block;
+}

@@ -1,9 +1,10 @@
+package Backend.Java.BasicQuestion;
 
 class PrimeNumber {
     
     public static void main(String[] args) {
         
-        int n = 1;
+        int n = 5;
         boolean isPrime = true;
 
         if (n <=1 ) {
